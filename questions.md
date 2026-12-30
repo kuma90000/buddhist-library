@@ -1,5 +1,7 @@
 # 哲学与逻辑
 
+**[佛教哲学的逻辑推导](https://kuma90000.github.io/buddhist-library/argument.html)**　·　[逐项检查前提](https://kuma90000.github.io/buddhist-library/argument.html#check)　·　[阅读正文](argument.md)　·　[独立读本](argument.pdf)
+
 [总纲与对读](README.md)　·　[哲学与逻辑](questions.md)　·　[宗教主张](claims.md)　·　[人物考辨](people.md)　·　[思想史](history.md)　·　[读法与出处](sources.md)　·　[对读书单](bibliography.md)　·　[GitHub 项目](projects.md)
 
 每一篇还原一个论证，找出它需要的前提，检验反驳能走多远。
