@@ -1,8 +1,14 @@
 # 佛教哲学与思想史
 
-**[佛教哲学的逻辑推导](https://kuma90000.github.io/buddhist-library/argument.html)**　·　[逐项检查前提](https://kuma90000.github.io/buddhist-library/argument.html#check)　·　[阅读正文](argument.md)　·　[独立读本](argument.pdf)
+**[佛教哲学九层论证](https://kuma90000.github.io/buddhist-library/argument.html)**　·　[基本前提](https://kuma90000.github.io/buddhist-library/argument.html#grounds)　·　[按学派对读](https://kuma90000.github.io/buddhist-library/argument.html#schools)　·　[术语随查](https://kuma90000.github.io/buddhist-library/argument.html#glossary)　·　[Markdown 全文](argument.md)　·　[完整读本](argument.pdf)
 
-不预设轮回、转生和地狱，哪些结论仍然成立？ 从有经验发生开始，用 20 步讨论无常、无我、空、执取、止息和慈悲。可逐项撤去前提，检查哪些结论仍有支持。
+先不假定轮回、转生和地狱存在，哪些结论还站得住？ 全书从最少假设出发，按逻辑学、认识论、本体论、时间与因果、意识哲学、自我理论、语言与概念、价值与伦理、解脱哲学展开。共 97 题，每题都从具体问题开始，说明各家理由、异议、还能保留的结论和未解决的问题。
+
+[九层怎样连成一条推导](https://kuma90000.github.io/buddhist-library/argument.html#thread)　·　[逐一撤去十二项前提](https://kuma90000.github.io/buddhist-library/argument.html#forks)　·　[九层结构化数据](nine.json)
+
+**[原二十步入门篇](https://kuma90000.github.io/buddhist-library/primer.html)**　·　[逐项检查前提](https://kuma90000.github.io/buddhist-library/primer.html#check)　·　[阅读正文](primer.md)　·　[独立读本](primer.pdf)
+
+入门篇保留最初的二十步推导和可开关的前提表。九层正文另行检查它没有说明的学派分歧。
 
 [总纲与对读](README.md)　·　[哲学与逻辑](questions.md)　·　[宗教主张](claims.md)　·　[人物考辨](people.md)　·　[思想史](history.md)　·　[读法与出处](sources.md)　·　[对读书单](bibliography.md)　·　[GitHub 项目](projects.md)
 
@@ -14,7 +20,7 @@
 
 [打开可点击目录的 PDF](guide.pdf)　·　[结构化资料](analysis.json)　·　[书目与研究入口](bibliography.md)
 
-网页包括 `index.html`、`argument.html` 和 `library.html`，下载仓库后可直接在浏览器中打开。下文和各分册可在 GitHub 内直接阅读。
+网页包括 `index.html`、`argument.html`、`primer.html` 和 `library.html`，下载仓库后可直接在浏览器中打开。下文和各分册可在 GitHub 内直接阅读。
 
 ## 五部分怎样衔接
 

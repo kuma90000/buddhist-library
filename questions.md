@@ -1,6 +1,8 @@
 # 哲学与逻辑
 
-**[佛教哲学的逻辑推导](https://kuma90000.github.io/buddhist-library/argument.html)**　·　[逐项检查前提](https://kuma90000.github.io/buddhist-library/argument.html#check)　·　[阅读正文](argument.md)　·　[独立读本](argument.pdf)
+**[佛教哲学九层论证](https://kuma90000.github.io/buddhist-library/argument.html)**　·　[基本前提](https://kuma90000.github.io/buddhist-library/argument.html#grounds)　·　[按学派对读](https://kuma90000.github.io/buddhist-library/argument.html#schools)　·　[术语随查](https://kuma90000.github.io/buddhist-library/argument.html#glossary)　·　[Markdown 全文](argument.md)　·　[完整读本](argument.pdf)
+
+**[原二十步入门篇](https://kuma90000.github.io/buddhist-library/primer.html)**　·　[逐项检查前提](https://kuma90000.github.io/buddhist-library/primer.html#check)　·　[阅读正文](primer.md)　·　[独立读本](primer.pdf)
 
 [总纲与对读](README.md)　·　[哲学与逻辑](questions.md)　·　[宗教主张](claims.md)　·　[人物考辨](people.md)　·　[思想史](history.md)　·　[读法与出处](sources.md)　·　[对读书单](bibliography.md)　·　[GitHub 项目](projects.md)
 
