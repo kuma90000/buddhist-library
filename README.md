@@ -38,27 +38,27 @@
 
 ## 01　佛教哲学在论证什么？
 
-> 许多佛教论证从苦与解脱出发，分别讨论事物如何存在、人如何延续、知识何以可靠，以及行动应以什么为目的。这些问题彼此关联，却没有一个结论可以替其余问题作答。
+> 苦为什么会持续，人能改变其中哪些条件？从这个问题出发，佛教思想逐步追问人如何延续、经验能告诉我们什么、应当怎样对待他人。以下按论证的关系整理，各家未必接受相同的前提。
 
 ### 条件与改变
 
-早期经文把苦的延续看作有条件的过程。若其中一环必须依赖某个条件，撤去该条件便能中止这一环。修行是否有效，还取决于能否找准这个条件、能否改变它。 〔1、2、3〕
+四谛把苦的延续归因于渴爱。缘起则分析感受、渴爱和执取怎样相互关联。若渴爱是这一过程不可缺少的条件，止息它便能中断过程。八正道由此提出训练办法，其成效仍需另行检验。 〔1、2、3〕
 
 ### 经验与主体
 
-身心过程会变化，也不完全听命于人。把它们认作恒常、自主的主体会遇到困难。接下来仍要解释，同一个人何以能承受先前行为的后果。 〔4、5〕
+人执取什么？一种执取是把变化的身心认作能始终作主的我。无常使这种认定遇到困难。《俱舍论》用身心活动的前后联系解释人的延续。要把这种联系延伸到死后，还需其他理由。 〔4、5、6〕
 
 ### 实在与概念
 
-中观追问，依赖条件才能成立的事物，如何可能拥有独立自足的本性？唯识则追问，经验呈现某一对象，是否足以确定它在心外以同样方式存在？两者的论证对象不同。 〔6、7〕
+对“我”的分析引出更广的争论。中观认为，凡依赖条件才能成立的事物，都不具独立自足的本性。唯识则质疑，仅凭对象在经验中呈现的方式，能否确定心外有同样的东西。 〔7、8〕
 
 ### 知识与论证
 
-一项经验可以确实发生，对它的解释仍可能有误。佛教因明分析直接认知与推论，要求说明所给理由为什么能排除相反的结论。这个要求也适用于关于前生的主张。 〔8、9〕
+一次体验可以确实发生，对它的解释却可能有误。因明区分直接认知和推论。要从某种经验推到它的成因，就得说明其他原因为什么不足以解释这段经验。这个要求同样适用于前生记忆。 〔9、10〕
 
 ### 价值与行动
 
-即使已经解释苦怎样产生，还需说明为什么应当止息苦、为什么别人的苦也给我行动的理由。菩萨伦理把后一问放在修行目标的中心。 〔10、11、12〕
+解释了苦怎样产生，仍须承认减少苦值得追求，才能得到行动的理由。菩萨伦理再进一步追问，若痛苦本身值得减轻，只因它属于别人便不必理会，依据是什么？ 〔11、12、13〕
 
 ### 核对出处
 
@@ -67,13 +67,14 @@
 3. [《转法轮经》SN 56.11](https://suttacentral.net/sn56.11/zh/zhuang)
 4. [《无我相经》SN 22.59](https://suttacentral.net/sn22.59/zh/zhuang)
 5. [车的比喻 SN 5.10](https://suttacentral.net/sn5.10/zh/zhuang)
-6. [《中论》卷四〈观四谛品〉](https://cbetaonline.dila.edu.tw/zh/T1564_004)
-7. [世亲《唯识二十论》75a · 共见狱卒](https://cbetaonline.dila.edu.tw/zh/T1590)
-8. [商羯罗主《因明入正理论》· 因的三个条件](https://cbetaonline.dila.edu.tw/zh/T1630)
-9. [法称的认识论](https://plato.stanford.edu/entries/dharmakiirti/)
-10. [《入菩萨行论》八品 90 偈起](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAntideva-bodhicaryAvatAra.htm)
-11. [斯坦福哲学百科 · 寂天](https://plato.stanford.edu/entries/shantideva/)
-12. [斯坦福哲学百科 · 印度佛教伦理](https://plato.stanford.edu/entries/ethics-indian-buddhism/)
+6. [《俱舍论》卷三十 · 业与相续，159a](https://cbetaonline.dila.edu.tw/zh/T1558_030)
+7. [《中论》卷四〈观四谛品〉](https://cbetaonline.dila.edu.tw/zh/T1564_004)
+8. [世亲《唯识二十论》75a · 共见狱卒](https://cbetaonline.dila.edu.tw/zh/T1590)
+9. [商羯罗主《因明入正理论》· 因的三个条件](https://cbetaonline.dila.edu.tw/zh/T1630)
+10. [法称的认识论](https://plato.stanford.edu/entries/dharmakiirti/)
+11. [《入菩萨行论》八品 90 偈起](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAntideva-bodhicaryAvatAra.htm)
+12. [斯坦福哲学百科 · 寂天](https://plato.stanford.edu/entries/shantideva/)
+13. [斯坦福哲学百科 · 印度佛教伦理](https://plato.stanford.edu/entries/ethics-indian-buddhism/)
 
 **关联阅读**　[四谛与解脱](questions.md#part-logic-truths)　·　[五蕴与无我](questions.md#part-logic-self)　·　[中观与空性](questions.md#part-logic-empty)　·　[认知与证言](questions.md#part-logic-knowledge)　·　[自他平等的理由](questions.md#part-logic-care)
 
@@ -319,7 +320,7 @@
 
 ### 两部僧传，两个措辞
 
-《续高僧传》记“和上定生弥勒前不？”答“决定得生”。《慈恩传》记“和上决定得生弥勒内院不？”答“得生”。“决定”二字从答句移到问句。两传或有承袭关系，不宜当作两份独立笔录。即便答语可靠，直接支持的也是他的确信。 〔5、6、7〕
+《续高僧传》记“和上定生弥勒前不？”答“决定得生”。《慈恩传》记“和上决定得生弥勒内院不？”答“得生”。“决定”二字一处在答句，一处在问句。两传或有承袭关系，不宜当作两份独立笔录。即便答语可靠，直接支持的也是他的确信。 〔5、6、7〕
 
 ### 死后的宣告
 

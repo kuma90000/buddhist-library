@@ -189,7 +189,7 @@
       "title": "佛教哲学在论证什么？",
       "short": "哲学总纲",
       "section": "study",
-      "lead": "许多佛教论证从苦与解脱出发，分别讨论事物如何存在、人如何延续、知识何以可靠，以及行动应以什么为目的。这些问题彼此关联，却没有一个结论可以替其余问题作答。",
+      "lead": "苦为什么会持续，人能改变其中哪些条件？从这个问题出发，佛教思想逐步追问人如何延续、经验能告诉我们什么、应当怎样对待他人。以下按论证的关系整理，各家未必接受相同的前提。",
       "chapter_url": "index.html#study/framework",
       "pdf_page": 7,
       "related": [
@@ -203,7 +203,7 @@
         {
           "number": 1,
           "heading": "条件与改变",
-          "text": "早期经文把苦的延续看作有条件的过程。若其中一环必须依赖某个条件，撤去该条件便能中止这一环。修行是否有效，还取决于能否找准这个条件、能否改变它。",
+          "text": "四谛把苦的延续归因于渴爱。缘起则分析感受、渴爱和执取怎样相互关联。若渴爱是这一过程不可缺少的条件，止息它便能中断过程。八正道由此提出训练办法，其成效仍需另行检验。",
           "topics": [
             "论证",
             "存在与因果"
@@ -217,51 +217,52 @@
         {
           "number": 2,
           "heading": "经验与主体",
-          "text": "身心过程会变化，也不完全听命于人。把它们认作恒常、自主的主体会遇到困难。接下来仍要解释，同一个人何以能承受先前行为的后果。",
+          "text": "人执取什么？一种执取是把变化的身心认作能始终作主的我。无常使这种认定遇到困难。《俱舍论》用身心活动的前后联系解释人的延续。要把这种联系延伸到死后，还需其他理由。",
           "topics": [
             "论证"
           ],
           "citations": [
             4,
-            5
+            5,
+            6
           ]
         },
         {
           "number": 3,
           "heading": "实在与概念",
-          "text": "中观追问，依赖条件才能成立的事物，如何可能拥有独立自足的本性？唯识则追问，经验呈现某一对象，是否足以确定它在心外以同样方式存在？两者的论证对象不同。",
+          "text": "对“我”的分析引出更广的争论。中观认为，凡依赖条件才能成立的事物，都不具独立自足的本性。唯识则质疑，仅凭对象在经验中呈现的方式，能否确定心外有同样的东西。",
           "topics": [
             "论证"
           ],
           "citations": [
-            6,
-            7
+            7,
+            8
           ]
         },
         {
           "number": 4,
           "heading": "知识与论证",
-          "text": "一项经验可以确实发生，对它的解释仍可能有误。佛教因明分析直接认知与推论，要求说明所给理由为什么能排除相反的结论。这个要求也适用于关于前生的主张。",
+          "text": "一次体验可以确实发生，对它的解释却可能有误。因明区分直接认知和推论。要从某种经验推到它的成因，就得说明其他原因为什么不足以解释这段经验。这个要求同样适用于前生记忆。",
           "topics": [
             "论证"
           ],
           "citations": [
-            8,
-            9
+            9,
+            10
           ]
         },
         {
           "number": 5,
           "heading": "价值与行动",
-          "text": "即使已经解释苦怎样产生，还需说明为什么应当止息苦、为什么别人的苦也给我行动的理由。菩萨伦理把后一问放在修行目标的中心。",
+          "text": "解释了苦怎样产生，仍须承认减少苦值得追求，才能得到行动的理由。菩萨伦理再进一步追问，若痛苦本身值得减轻，只因它属于别人便不必理会，依据是什么？",
           "topics": [
             "论证",
             "价值"
           ],
           "citations": [
-            10,
             11,
-            12
+            12,
+            13
           ]
         }
       ],
@@ -303,44 +304,51 @@
         },
         {
           "number": 6,
+          "label": "《俱舍论》卷三十 · 业与相续，159a",
+          "url": "https://cbetaonline.dila.edu.tw/zh/T1558_030",
+          "text_id": "T1558",
+          "part_ordinal": 30
+        },
+        {
+          "number": 7,
           "label": "《中论》卷四〈观四谛品〉",
           "url": "https://cbetaonline.dila.edu.tw/zh/T1564_004",
           "text_id": "T1564",
           "part_ordinal": 4
         },
         {
-          "number": 7,
+          "number": 8,
           "label": "世亲《唯识二十论》75a · 共见狱卒",
           "url": "https://cbetaonline.dila.edu.tw/zh/T1590",
           "text_id": "T1590",
           "part_ordinal": 1
         },
         {
-          "number": 8,
+          "number": 9,
           "label": "商羯罗主《因明入正理论》· 因的三个条件",
           "url": "https://cbetaonline.dila.edu.tw/zh/T1630",
           "text_id": "T1630",
           "part_ordinal": 1
         },
         {
-          "number": 9,
+          "number": 10,
           "label": "法称的认识论",
           "url": "https://plato.stanford.edu/entries/dharmakiirti/"
         },
         {
-          "number": 10,
+          "number": 11,
           "label": "《入菩萨行论》八品 90 偈起",
           "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAntideva-bodhicaryAvatAra.htm",
           "text_id": "GR:zAntideva-bodhicaryAvatAra",
           "part_ordinal": 1
         },
         {
-          "number": 11,
+          "number": 12,
           "label": "斯坦福哲学百科 · 寂天",
           "url": "https://plato.stanford.edu/entries/shantideva/"
         },
         {
-          "number": 12,
+          "number": 13,
           "label": "斯坦福哲学百科 · 印度佛教伦理",
           "url": "https://plato.stanford.edu/entries/ethics-indian-buddhism/"
         }
@@ -889,7 +897,7 @@
         {
           "number": 3,
           "heading": "两部僧传，两个措辞",
-          "text": "《续高僧传》记“和上定生弥勒前不？”答“决定得生”。《慈恩传》记“和上决定得生弥勒内院不？”答“得生”。“决定”二字从答句移到问句。两传或有承袭关系，不宜当作两份独立笔录。即便答语可靠，直接支持的也是他的确信。",
+          "text": "《续高僧传》记“和上定生弥勒前不？”答“决定得生”。《慈恩传》记“和上决定得生弥勒内院不？”答“得生”。“决定”二字一处在答句，一处在问句。两传或有承袭关系，不宜当作两份独立笔录。即便答语可靠，直接支持的也是他的确信。",
           "topics": [
             "文献",
             "历史"
@@ -977,6 +985,7 @@
       "pdf_page": 14,
       "related": [
         "logic.conditions",
+        "logic.path",
         "logic.release",
         "study.ethics",
         "claims.samsara"
@@ -1437,13 +1446,230 @@
       ]
     },
     {
+      "id": "logic.path",
+      "title": "八正道为什么把行为、专注和认识放在一起？",
+      "short": "八正道与三学",
+      "section": "logic",
+      "lead": "八正道有两种需要分开检验的主张。一是怎样言行才算正当。二是这样做为什么有助于认识事实、止息苦。",
+      "chapter_url": "index.html#logic/path",
+      "pdf_page": 19,
+      "related": [
+        "logic.truths",
+        "logic.desire",
+        "logic.knowledge",
+        "study.ethics"
+      ],
+      "paragraphs": [
+        {
+          "number": 1,
+          "heading": "八项训练解决三个问题",
+          "text": "怎么看、想做什么，涉及正见与正思惟。怎样说话、行事、谋生，涉及正语、正业、正命。怎样培养有益的心态并保持觉察与专注，涉及正精进、正念、正定。这里按巴利《中部》 44 的慧、戒、定三类归纳。",
+          "topics": [
+            "文献",
+            "价值"
+          ],
+          "citations": [
+            1,
+            2
+          ]
+        },
+        {
+          "number": 2,
+          "heading": "分类与先后有别",
+          "text": "汉译〈法乐比丘尼经〉把正精进所对应的“正方便”列在慧类，巴利平行经归于定类。两种分法都能列全八项。把一项放进哪一类，不能直接决定八项必须依什么次序练。",
+          "topics": [
+            "文献",
+            "论证"
+          ],
+          "citations": [
+            3,
+            2
+          ]
+        },
+        {
+          "number": 3,
+          "heading": "从不悔到如实知见",
+          "text": "〈何义经〉把守戒与认识连起来。持戒使人不悔，由此生欢悦，逐渐安定、专注，进而如实知见。即使同意不伤害有道德价值，仍可追问，一个人的心更安定，为何他的判断就更准确？还需说明他怎样察觉并纠正错误。",
+          "topics": [
+            "存在与因果",
+            "论证"
+          ],
+          "citations": [
+            4,
+            5
+          ]
+        },
+        {
+          "number": 4,
+          "heading": "“正见”也包含事实判断",
+          "text": "汉译〈圣道经〉把承认业报和来世列入正见。巴利《中部》 117 区分两种正见，一种也包含这些信念，另一种指修道中的智慧。可以暂缓接受来世来考察训练的部分作用，同时保留经文赋予正见的完整含义。",
+          "topics": [
+            "文献",
+            "存在与因果"
+          ],
+          "citations": [
+            6,
+            7
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "《相应部》45.8 · 八支及正精进 §2–10",
+          "url": "https://suttacentral.net/sn45.8/zh/zhuang",
+          "text_id": "SC:sn45.8",
+          "part_ordinal": 1
+        },
+        {
+          "number": 2,
+          "label": "《中部》44 · 三类训练 §11.3–5",
+          "url": "https://suttacentral.net/mn44/zh/zhuang",
+          "text_id": "SC:mn44",
+          "part_ordinal": 1
+        },
+        {
+          "number": 3,
+          "label": "《中阿含经》第 210 经〈法乐比丘尼经〉",
+          "url": "https://suttacentral.net/ma210",
+          "text_id": "SC:ma210",
+          "part_ordinal": 1
+        },
+        {
+          "number": 4,
+          "label": "《中阿含经》第 42 经〈何义经〉",
+          "url": "https://suttacentral.net/ma42",
+          "text_id": "SC:ma42",
+          "part_ordinal": 1
+        },
+        {
+          "number": 5,
+          "label": "《增支部》10.1 · 持戒的目的 §11",
+          "url": "https://suttacentral.net/an10.1/zh/zhuang",
+          "text_id": "SC:an10.1",
+          "part_ordinal": 1
+        },
+        {
+          "number": 6,
+          "label": "《中阿含经》第 189 经〈圣道经〉",
+          "url": "https://suttacentral.net/ma189",
+          "text_id": "SC:ma189",
+          "part_ordinal": 1
+        },
+        {
+          "number": 7,
+          "label": "《中部》117 · 两种正见 §6–8",
+          "url": "https://suttacentral.net/mn117/zh/zhuang",
+          "text_id": "SC:mn117",
+          "part_ordinal": 1
+        }
+      ]
+    },
+    {
+      "id": "logic.desire",
+      "title": "想要断除欲望，这个愿望本身有矛盾吗？",
+      "short": "渴爱与修行意愿",
+      "section": "logic",
+      "lead": "这项反驳有两种形式。一种质疑，修行的动力本身会不会就是要断的苦因。另一种质疑，就算愿望有用，最后又靠什么让这个愿望停下来。",
+      "chapter_url": "index.html#logic/desire",
+      "pdf_page": 20,
+      "related": [
+        "logic.truths",
+        "logic.conditions",
+        "logic.path",
+        "logic.release"
+      ],
+      "paragraphs": [
+        {
+          "number": 1,
+          "heading": "第一问，所有追求都是苦因吗",
+          "text": "《转法轮经》把苦因说成会推动再次受生、伴随贪喜的渴爱，巴利语用 taṇhā。《相应部》 45.8 解释正精进时反而要求培养意愿，巴利语用 chanda，促使人防止不善、发展善。两段没有同时要求放弃和保留一切动机。",
+          "topics": [
+            "文献",
+            "论证",
+            "价值"
+          ],
+          "citations": [
+            1,
+            2
+          ]
+        },
+        {
+          "number": 2,
+          "heading": "不能只靠换一个词",
+          "text": "意愿这个词本身并不保证目的正当。何况《相应部》 51.15 的问者与阿难在讨论以欲断欲时，前后用的正是同一个词 chanda。只靠把两个巴利词译成不同的汉字，并没有回答这一次质疑。",
+          "topics": [
+            "文献",
+            "论证"
+          ],
+          "citations": [
+            3
+          ]
+        },
+        {
+          "number": 3,
+          "heading": "第二问，是否需要无穷多个愿望",
+          "text": "设想每一个愿望的消失，都必须另起一个愿望去消除它。如此便没有止境。阿难的答复是否定这一必要条件。为达成某一目标而有的意愿，可以在达成时自行平息，无须再加一道命令。经文用这个回答说明求得阿罗汉果的意愿。",
+          "topics": [
+            "论证"
+          ],
+          "citations": [
+            4
+          ]
+        },
+        {
+          "number": 4,
+          "heading": "论证能解决的范围",
+          "text": "“现在有意愿，达成后这项意愿止息”并无逻辑矛盾。这只说明修行有动力和它有终点可以并存。修行者能否真正达到目标、能否辨认对成就的贪著，仍须考察实践和经验。",
+          "topics": [
+            "论证",
+            "存在与因果"
+          ],
+          "citations": [
+            4,
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "《转法轮经》· 苦因 §4.4–7",
+          "url": "https://suttacentral.net/sn56.11/zh/zhuang",
+          "text_id": "SC:sn56.11",
+          "part_ordinal": 1
+        },
+        {
+          "number": 2,
+          "label": "《相应部》45.8 · 八支及正精进 §2–10",
+          "url": "https://suttacentral.net/sn45.8/zh/zhuang",
+          "text_id": "SC:sn45.8",
+          "part_ordinal": 1
+        },
+        {
+          "number": 3,
+          "label": "《相应部》51.15 · 以欲断欲 §4–5",
+          "url": "https://www.dhammatalks.org/suttas/SN/SN51_15.html",
+          "text_id": "SC:sn51.15",
+          "part_ordinal": 1
+        },
+        {
+          "number": 4,
+          "label": "《相应部》51.15 · 目标达到以后 §5.1",
+          "url": "https://www.dhammatalks.org/suttas/SN/SN51_15.html",
+          "text_id": "SC:sn51.15",
+          "part_ordinal": 1
+        }
+      ]
+    },
+    {
       "id": "logic.release",
       "title": "涅槃所止息的究竟是什么？",
       "short": "涅槃与死后",
       "section": "logic",
       "lead": "“已经解脱的人仍然会疼痛吗？”和“解脱者死后是否还存在？”常被当成同一个问题来回答。早期经文分别处理这两件事。",
       "chapter_url": "index.html#logic/release",
-      "pdf_page": 19,
+      "pdf_page": 21,
       "related": [
         "logic.truths",
         "logic.self",
@@ -1554,7 +1780,7 @@
       "section": "logic",
       "lead": "“世俗谛”和“胜义谛”都用来谈真理，分界却因论书而异。一种问分析在哪里停止，另一种追问分析所得能否独立成立。",
       "chapter_url": "index.html#logic/levels",
-      "pdf_page": 20,
+      "pdf_page": 22,
       "related": [
         "logic.empty",
         "logic.parts",
@@ -1651,7 +1877,7 @@
       "section": "logic",
       "lead": "《中论》先让反对者提出因果将被取消的指控，再把同一项指控转向主张事物有固定自性的一方。",
       "chapter_url": "index.html#logic/empty",
-      "pdf_page": 21,
+      "pdf_page": 23,
       "related": [
         "logic.levels",
         "logic.parts",
@@ -1747,7 +1973,7 @@
       "section": "logic",
       "lead": "世亲要回应一个认识论难题。若许多人在同一时间和地点看见同一对象，又都受到它的影响，能否断定这个对象独立于这些经验而存在？",
       "chapter_url": "index.html#logic/mind",
-      "pdf_page": 22,
+      "pdf_page": 24,
       "related": [
         "claims.hell",
         "logic.knowledge",
@@ -1846,7 +2072,7 @@
       "section": "logic",
       "lead": "有的经直接肯定“我”，另一些经又排除某种“我”。要判断它们是否矛盾，先要找出在每一句里，究竟什么被肯定、什么被否定。",
       "chapter_url": "index.html#logic/nature",
-      "pdf_page": 23,
+      "pdf_page": 25,
       "related": [
         "logic.self",
         "logic.empty",
@@ -1949,7 +2175,7 @@
       "section": "logic",
       "lead": "法藏在《华严一乘教义分齐章》讨论六相，把总与别、同与异、成与坏放在一起。他的难题是，部分如何各有区别，又能共同构成一个整体。",
       "chapter_url": "index.html#logic/parts",
-      "pdf_page": 24,
+      "pdf_page": 26,
       "related": [
         "logic.empty",
         "logic.levels",
@@ -2043,7 +2269,7 @@
       "section": "logic",
       "lead": "寂天的论证既需要对自我的批判，也需要一条伦理前提。受苦本身就提供了减轻它的理由，而且相同的理由不能因人而无故失效。",
       "chapter_url": "index.html#logic/care",
-      "pdf_page": 25,
+      "pdf_page": 27,
       "related": [
         "study.ethics",
         "study.bodhisattva",
@@ -2127,7 +2353,7 @@
       "section": "logic",
       "lead": "在陈那、法称一系的认识论中，经验怎样发生、它是否可靠、听到这份报告的人有何理由相信，是三件需要分开的事。",
       "chapter_url": "index.html#logic/knowledge",
-      "pdf_page": 26,
+      "pdf_page": 28,
       "related": [
         "logic.inference",
         "claims.proof",
@@ -2209,7 +2435,7 @@
       "section": "logic",
       "lead": "因明用“因三相”检查理由与待证性质之间的联系。它还要求，若要凭没有观察到某物推断它不存在，先说明它若存在为什么本应被发现。",
       "chapter_url": "index.html#logic/inference",
-      "pdf_page": 27,
+      "pdf_page": 29,
       "related": [
         "claims.proof",
         "claims.karma",
@@ -2324,7 +2550,7 @@
       "section": "claims",
       "lead": "再生指一个生命结束后又有下一生。轮回说还要解释生死为什么反复发生，以及这种反复能否终止。",
       "chapter_url": "index.html#claims/samsara",
-      "pdf_page": 28,
+      "pdf_page": 30,
       "related": [
         "study.rebirth",
         "logic.conditions",
@@ -2419,7 +2645,7 @@
       "section": "claims",
       "lead": "假如再生必须有一个不变的主体，无我和再生就会冲突。《俱舍论》主张，前后生之间可以有因果相续，无须同一个主体从前生进入后世。",
       "chapter_url": "index.html#claims/continuity",
-      "pdf_page": 29,
+      "pdf_page": 31,
       "related": [
         "logic.person",
         "logic.self",
@@ -2522,7 +2748,7 @@
       "section": "claims",
       "lead": "法称讨论了两个推论。由今生第一念向前追溯，和由临终的心往后推断，所需的理由不同。即使前一论证成功，也不能省去后一论证。",
       "chapter_url": "index.html#claims/proof",
-      "pdf_page": 30,
+      "pdf_page": 32,
       "related": [
         "logic.inference",
         "logic.knowledge",
@@ -2653,7 +2879,7 @@
       "section": "claims",
       "lead": "即使接受业报说，这个推断也不成立。从“某种行为会带来痛苦”倒推当事人做过这种事，还得证明这痛苦没有别的来源。",
       "chapter_url": "index.html#claims/karma",
-      "pdf_page": 31,
+      "pdf_page": 33,
       "related": [
         "study.ethics",
         "logic.conditions",
@@ -2772,7 +2998,7 @@
       "section": "claims",
       "lead": "《天使经》把地狱列为死后的去处。《俱舍论》还给出方位、距离和寿量。在这套说法里，“无间”也有期限。",
       "chapter_url": "index.html#claims/hell",
-      "pdf_page": 32,
+      "pdf_page": 34,
       "related": [
         "study.hell",
         "logic.mind",
@@ -2868,7 +3094,7 @@
       "section": "claims",
       "lead": "发愿行菩萨道，是承诺自己愿意救度众生。相信观音应声救苦，还要接受两项主张，确有这样一位菩萨，而且这位菩萨能听见求助并使人脱险。",
       "chapter_url": "index.html#claims/guanyin",
-      "pdf_page": 33,
+      "pdf_page": 35,
       "related": [
         "study.bodhisattva",
         "logic.care",
@@ -2950,7 +3176,7 @@
       "section": "claims",
       "lead": "“唐代有位僧人名叫地藏”“后人奉他为地藏菩萨的化身”“他确是菩萨化身”这三句话，需要三种不同的证据。",
       "chapter_url": "index.html#claims/dizang",
-      "pdf_page": 34,
+      "pdf_page": 36,
       "related": [
         "claims.guanyin",
         "claims.tulku",
@@ -3072,7 +3298,7 @@
       "section": "claims",
       "lead": "承认众生可以再生，还不足以指定谁是谁的后身。认定某人继承一个宗教职位，还涉及谁有权作决定、团体怎样接受这一决定。",
       "chapter_url": "index.html#claims/tulku",
-      "pdf_page": 35,
+      "pdf_page": 37,
       "related": [
         "claims.proof",
         "history.tibet",
@@ -3152,7 +3378,7 @@
       "section": "claims",
       "lead": "可以，关键是“心”指什么。有的解释把问题转到当下如何修心。智旭则既坚持净土实有，又主张一切世界都不在心性之外。",
       "chapter_url": "index.html#claims/sukhavati",
-      "pdf_page": 36,
+      "pdf_page": 38,
       "related": [
         "study.pilgrim",
         "people.huineng",
@@ -3238,7 +3464,7 @@
       "section": "people",
       "lead": "史家可以研究瞿昙的活动、教团的形成和佛陀形象的变化。称他为彻底觉悟者，还包含对觉悟标准和宗教体验的判断。",
       "chapter_url": "index.html#people/buddha",
-      "pdf_page": 37,
+      "pdf_page": 39,
       "related": [
         "study.teacher",
         "history.origins",
@@ -3399,7 +3625,7 @@
       "section": "people",
       "lead": "唐代译经僧、弥勒信徒、僧传中的圣者与小说中的唐僧，各有不同的材料依据。",
       "chapter_url": "index.html#people/xuanzang",
-      "pdf_page": 38,
+      "pdf_page": 40,
       "related": [
         "study.pilgrim",
         "logic.inference",
@@ -3578,7 +3804,7 @@
       "section": "people",
       "lead": "研究龙树，可靠的起点是较能确定归属的论著。传记、宗教尊号和同名著作都需要另行核实。",
       "chapter_url": "index.html#people/nagarjuna",
-      "pdf_page": 39,
+      "pdf_page": 41,
       "related": [
         "logic.empty",
         "logic.levels",
@@ -3681,7 +3907,7 @@
       "section": "people",
       "lead": "《摄大乘论》的作者归属、弥勒授法的传说和《瑜伽师地论》的形成史，需要分别考察。",
       "chapter_url": "index.html#people/asanga",
-      "pdf_page": 40,
+      "pdf_page": 42,
       "related": [
         "logic.mind",
         "history.debates",
@@ -3790,7 +4016,7 @@
       "section": "people",
       "lead": "译经的时间、协作方式和译文质量各有查证的方法。僧传还借一则临终誓言，说明后人为什么信任他的译文。",
       "chapter_url": "index.html#people/kumarajiva",
-      "pdf_page": 41,
+      "pdf_page": 43,
       "related": [
         "logic.empty",
         "claims.sukhavati",
@@ -3899,7 +4125,7 @@
       "section": "people",
       "lead": "慧能与弘忍的师承关系、南宗推尊的第六祖、不同《坛经》中的说法者，能由史料确认的程度并不相同。",
       "chapter_url": "index.html#people/huineng",
-      "pdf_page": 42,
+      "pdf_page": 44,
       "related": [
         "claims.sukhavati",
         "logic.nature",
@@ -4029,7 +4255,7 @@
       "section": "people",
       "lead": "莲花生何时入藏、他的教法何时见于写本、他何时被尊为佛，分别要看不同时期的证据。",
       "chapter_url": "index.html#people/padmasambhava",
-      "pdf_page": 43,
+      "pdf_page": 45,
       "related": [
         "history.tibet",
         "claims.tulku",
@@ -4134,7 +4360,7 @@
       "section": "history",
       "lead": "现存经文、古代铭刻和写本各有自己的年代。要判断一种思想有多早，须先辨明究竟在给哪件事定年。",
       "chapter_url": "index.html#history/origins",
-      "pdf_page": 44,
+      "pdf_page": 46,
       "related": [
         "people.buddha",
         "logic.truths"
@@ -4235,7 +4461,7 @@
       "section": "history",
       "lead": "早期经典常针对特定听众展开问答。各部派的论书试图把散见各处的说法放进一个连贯的分类系统，于是产生了更多关于时间、因果和人的争论。",
       "chapter_url": "index.html#history/analysis",
-      "pdf_page": 45,
+      "pdf_page": 47,
       "related": [
         "logic.levels",
         "logic.person",
@@ -4351,7 +4577,7 @@
       "section": "history",
       "lead": "“菩萨”在不同文本中所指不同。追踪这个词，既能看到修行目标的变化，也能看到具名菩萨信仰的展开。",
       "chapter_url": "index.html#history/mahayana",
-      "pdf_page": 46,
+      "pdf_page": 48,
       "related": [
         "logic.care",
         "claims.guanyin",
@@ -4468,7 +4694,7 @@
       "section": "history",
       "lead": "关于事物如何成立、经验怎样呈现、理由何以可靠，印度佛教学者提出了不同方案。后来的学者经常跨越这些论题。",
       "chapter_url": "index.html#history/debates",
-      "pdf_page": 47,
+      "pdf_page": 49,
       "related": [
         "logic.empty",
         "logic.mind",
@@ -4591,7 +4817,7 @@
       "section": "history",
       "lead": "印度不同年代、不同传承的经论进入汉语后，读者既要处理译词差异，又要解释被视为佛说的文本为何会有不同立场。",
       "chapter_url": "index.html#history/translations",
-      "pdf_page": 48,
+      "pdf_page": 50,
       "related": [
         "people.kumarajiva",
         "people.xuanzang",
@@ -4718,7 +4944,7 @@
       "section": "history",
       "lead": "今天的地区分布容易使人以为，每个地方从一开始就只有一套教法。早期旅行记录、造像和后来的僧团往来，呈现了更复杂的情况。",
       "chapter_url": "index.html#history/south",
-      "pdf_page": 49,
+      "pdf_page": 51,
       "related": [
         "logic.conditions",
         "claims.guanyin",
@@ -4830,7 +5056,7 @@
       "section": "history",
       "lead": "朝鲜半岛和日本的思想家面对汉译经典，却提出了各自的问题。东亚的流传还包括抄写、刊刻和重新编定经藏。",
       "chapter_url": "index.html#history/regions",
-      "pdf_page": 50,
+      "pdf_page": 52,
       "related": [
         "logic.levels",
         "claims.sukhavati",
@@ -4933,7 +5159,7 @@
       "section": "history",
       "lead": "藏地保留下来的经、论、修法和制度史料，回答的是几类不同的问题。区分它们，才能辨认一项主张的来源。",
       "chapter_url": "index.html#history/tibet",
-      "pdf_page": 51,
+      "pdf_page": 53,
       "related": [
         "people.padmasambhava",
         "claims.tulku",
@@ -5036,7 +5262,7 @@
       "section": "history",
       "lead": "禅修、社会参与和反歧视进入近现代公共生活。它们各自回应不同的历史处境，不能直接当作古代佛教的共同原貌。",
       "chapter_url": "index.html#history/modern",
-      "pdf_page": 52,
+      "pdf_page": 54,
       "related": [
         "logic.care",
         "claims.karma",

@@ -38,7 +38,7 @@
 
 ## 可复用的资料
 
-[analysis.json](analysis.json) 按五个栏目保存 46 篇文章、段落、分类、出处、关联篇目与读本页码。每段的 `citations` 对应本篇 `sources` 的编号。`text_id` 是检索标识，`part_ordinal` 从 1 起算，表示所据电子文本分段次序，未必等同于纸本卷次。
+[analysis.json](analysis.json) 按五个栏目保存 48 篇文章、段落、分类、出处、关联篇目与读本页码。每段的 `citations` 对应本篇 `sources` 的编号。`text_id` 是检索标识，`part_ordinal` 从 1 起算，表示所据电子文本分段次序，未必等同于纸本卷次。
 
 ## 资料入口
 
