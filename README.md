@@ -1,10 +1,14 @@
 # 佛教哲学与思想史
 
-**[佛教哲学九层论证](https://kuma90000.github.io/buddhist-library/argument.html)**　·　[基本前提](https://kuma90000.github.io/buddhist-library/argument.html#grounds)　·　[按学派对读](https://kuma90000.github.io/buddhist-library/argument.html#schools)　·　[术语随查](https://kuma90000.github.io/buddhist-library/argument.html#glossary)　·　[Markdown 全文](argument.md)　·　[完整读本](argument.pdf)
+**[佛教哲学九层论证](https://kuma90000.github.io/buddhist-library/argument.html)**　·　[基本前提](https://kuma90000.github.io/buddhist-library/argument.html#grounds)　·　[按学派对读](https://kuma90000.github.io/buddhist-library/argument.html#schools)　·　[术语随查](https://kuma90000.github.io/buddhist-library/argument.html#glossary)　·　[Markdown 全文](argument.md)　·　[逐题出处](argument-sources.md)　·　[完整读本](argument.pdf)
 
 先不假定轮回、转生和地狱存在，哪些结论还站得住？ 全书从最少假设出发，按逻辑学、认识论、本体论、时间与因果、意识哲学、自我理论、语言与概念、价值与伦理、解脱哲学展开。共 97 题，每题都从具体问题开始，说明各家理由、异议、还能保留的结论和未解决的问题。
 
-[九层怎样连成一条推导](https://kuma90000.github.io/buddhist-library/argument.html#thread)　·　[逐一撤去十二项前提](https://kuma90000.github.io/buddhist-library/argument.html#forks)　·　[九层结构化数据](nine.json)
+[从一次换班追问谁有履约的责任](https://kuma90000.github.io/buddhist-library/argument.html#thread)　·　[逐一撤去十二项前提](https://kuma90000.github.io/buddhist-library/argument.html#forks)　·　[九层结构化数据](nine.json)
+
+第一次接触佛教哲学，可以先读[昨天的承诺](https://kuma90000.github.io/buddhist-library/argument.html#thread)。昨天的我和今天的我有些不同，为什么今天仍该履约？认定是同一个人需要证据，从“我答应过”推到“我应该去”还需要一条可以争论的道德原则。九层分别检查这些步骤。各题先解释本题用词，再展开原论、反驳和仍待回答的问题。
+
+也可以自己试三次。用[九格表](https://kuma90000.github.io/buddhist-library/argument.html#wheel)检查一个理由指向哪一边，在[找瓶子的检验](https://kuma90000.github.io/buddhist-library/argument.html#bottles)里改变有瓶的地点数，或[断开一只开关](https://kuma90000.github.io/buddhist-library/argument.html#switches)看两种解释何时给出不同预测。要看学派的分歧，可从[同一件事为什么有两套解释](https://kuma90000.github.io/buddhist-library/argument.html#v4-5)、[为什么另立第八识](https://kuma90000.github.io/buddhist-library/argument.html#v5-8-s6)、[怎样判断解脱会不会失去](https://kuma90000.github.io/buddhist-library/argument.html#v9-7)读起。
 
 **[原二十步入门篇](https://kuma90000.github.io/buddhist-library/primer.html)**　·　[逐项检查前提](https://kuma90000.github.io/buddhist-library/primer.html#check)　·　[阅读正文](primer.md)　·　[独立读本](primer.pdf)
 
